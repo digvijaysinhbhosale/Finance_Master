@@ -1,0 +1,513 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+
+
+/* Navbar */
+.nav-link {
+  border-radius: 8px;
+  margin-bottom: 6px;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ✅ Active link — black background + white text */
+.active-link {
+  background-color: #000 !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+/* Inactive link — just white text */
+.inactive-link {
+  color: #fff !important;
+}
+
+
+
+/* Add these styles to your index.css file */
+.quick-actions-grid .btn {
+  font-size: 0.8rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.quick-actions-grid .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.user-section {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.active-link {
+  background-color: rgba(255,255,255,0.2) !important;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.inactive-link:hover {
+  background-color: rgba(255,255,255,0.1) !important;
+  border-radius: 8px;
+}
+
+
+/* Active NavLink Styles */
+.active-link {
+  background-color: white !important;
+  color: black !important;
+  font-weight: bold !important;
+  border-radius: 6px;
+}
+
+.inactive-link {
+  color: white !important;
+  font-weight: normal;
+}
+
+/* Ensure icons also change color in active state */
+.active-link .bi {
+  color: black !important;
+}
+
+/* Hover effects for inactive links */
+.nav-link:hover:not(.active-link) {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px;
+  color: white !important;
+}
+
+/* Specific styling for the sidebar navigation */
+.bg-primary .nav-link {
+  padding: 8px 12px;
+  margin: 2px 0;
+  transition: all 0.3s ease;
+}
+
+/* Master Data and Additional Features headers */
+.bg-primary .nav-link.fw-bold {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px;
+  margin-top: 10px !important;
+  margin-bottom: 5px !important;
+}
+
+/* Nested list indentation */
+.bg-primary .nav.flex-column.ms-3 {
+  margin-left: 15px !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 10px;
+}
+
+/* Remove default underline from NavLink */
+.nav-link {
+  text-decoration: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* Enhanced Color Scheme */
+:root {
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --topbar-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  --sidebar-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --topbar-bg: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  --active-color: #4ecdc4;
+  --hover-color: rgba(255, 255, 255, 0.1);
+  --text-light: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.7);
+}
+
+/* Sidebar Styling */
+.bg-gradient {
+  background: var(--sidebar-bg) !important;
+}
+
+/* Navigation Links */
+.active-nav {
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.hover-nav:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+  transform: translateX(5px);
+  transition: all 0.3s ease;
+}
+
+/* Top Bar Enhancements */
+.text-orange {
+  color: #ee5a24 !important;
+}
+
+/* Interactive Elements */
+.interactive-buttons-container {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Button Enhancements */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+/* Card Styling */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Smooth Transitions */
+.nav-link {
+  transition: all 0.3s ease !important;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+}
+
+/* Badge Styling */
+.badge {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* Form Control Styling */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bg-gradient {
+    width: 100% !important;
+  }
+  
+  .flex-grow-1 {
+    margin-left: 0 !important;
+  }
+}
+
+/* Animation for sidebar items */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.nav-item {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Gradient text for special elements */
+.gradient-text {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Enhanced Color Scheme */
+:root {
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --topbar-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  --sidebar-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --topbar-bg: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  --active-color: #4ecdc4;
+  --hover-color: rgba(255, 255, 255, 0.1);
+  --text-light: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.7);
+}
+
+/* Active Page Highlight Styling */
+.active-page-highlight {
+  background: #ffffff !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
+  transform: scale(1.02);
+  transition: all 0.3s ease !important;
+}
+
+.active-page-highlight i {
+  color: #667eea !important;
+  font-weight: bold;
+}
+ 
+/* Sidebar Styling */
+.bg-gradient {
+  background: var(--sidebar-bg) !important;
+}
+
+/* Navigation Links */
+.hover-nav:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+  transform: translateX(5px);
+  transition: all 0.3s ease;
+}
+
+/* Top Bar Enhancements */
+.text-orange {
+  color: #ee5a24 !important;
+}
+
+/* Interactive Elements */
+.interactive-buttons-container {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Button Enhancements */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  border: none;
+  border-radius: 10px;
+}
+
+/* Card Styling */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Smooth Transitions */
+.nav-link {
+  transition: all 0.3s ease !important;
+  padding: 12px 20px !important;
+  margin: 4px 0 !important;
+  border-radius: 25px !important;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+}
+
+/* Badge Styling */
+.badge {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* Form Control Styling */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bg-gradient {
+    width: 100% !important;
+  }
+  
+  .flex-grow-1 {
+    margin-left: 0 !important;
+  }
+}
+
+/* Animation for sidebar items */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.nav-item {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Gradient text for special elements */
+.gradient-text {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Active page indicator animation */
+@keyframes activePulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+.active-page-highlight {
+  animation: activePulse 2s infinite;
+}
+
+/* Icon styling for active state */
+.active-page-highlight .bi::before {
+  font-weight: bold !important;
+}
+
+/* Hover effect for non-active items */
+.nav-link:not(.active-page-highlight):hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  transform: translateX(8px);
+}
+
+/* Active page text styling */
+.active-page-highlight span {
+  font-weight: 800 !important;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,49 @@
+.card {
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.table th,
+.table td {
+  vertical-align: middle !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f5f9ff;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-danger:hover {
+  transform: scale(1.05);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #333;
+}
+
+h5 {
+  font-weight: 600;
+}
+
+
+
+
+/* Add this to your Ledgers.css file */
+
+.container.py-4 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+}
+
+.card.shadow-sm.mb-4 {
+    margin-bottom: 5rem !important;
+}
+
+.card.shadow-sm {
+    margin-bottom: 0 !important;
+}

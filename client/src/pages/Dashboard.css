@@ -1,0 +1,639 @@
+.dashboard h2 {
+  font-weight: 600;
+  color: #222;
+}
+
+.dash-card {
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.dash-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.dash-card h4 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+.dash-card h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.dashboard h2 {
+  font-weight: bold;
+  color: #333;
+}
+
+.dash-card {
+  border-radius: 15px;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+
+
+
+/* Dashboard.css - Enhanced Dashboard Styles with Horizontal Layout */
+
+/* Main Dashboard Container */
+.dashboard {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* Stats Container - Forces horizontal layout */
+.stats-container {
+  width: 100%;
+}
+
+.stats-container .row {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Gradient Text Animation */
+.gradient-text {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shift 3s ease infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { 
+    filter: hue-rotate(0deg); 
+  }
+  50% { 
+    filter: hue-rotate(10deg); 
+  }
+}
+
+/* Stat Cards Styling */
+.stat-card {
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: white;
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+  transform-origin: left;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important;
+}
+
+.stat-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* Stat Icon Styling */
+.stat-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover .stat-icon {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.stat-icon i {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Custom Background Colors */
+.bg-purple {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.text-purple {
+  color: #6610f2;
+}
+
+/* Chart Cards Styling */
+.chart-card {
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.chart-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12) !important;
+}
+
+.chart-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Pulse Animation for Badges */
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+/* Fade In Animation */
+.fade-in {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Quick Stats Styling */
+.quick-stat-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.quick-stat-item:last-child {
+  border-bottom: none;
+}
+
+.quick-stat-item:hover {
+  padding-left: 0.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+/* Progress Bar Styling */
+.progress {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #e9ecef;
+  height: 6px;
+}
+
+.progress-bar {
+  transition: width 1s ease-in-out;
+  border-radius: 10px;
+}
+
+/* Purple Progress Bar */
+.progress-bar.bg-purple,
+.progress-bar[variant="purple"] {
+  background-color: #6610f2 !important;
+}
+
+/* Custom Badge Colors */
+.badge.bg-purple {
+  background-color: #6610f2 !important;
+}
+
+.badge {
+  font-weight: 500;
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  font-size: 0.75rem;
+}
+
+/* Recharts Custom Styles */
+.recharts-default-tooltip {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+  border: none !important;
+}
+
+.recharts-surface {
+  transition: all 0.3s ease;
+}
+
+.chart-card:hover .recharts-surface {
+  filter: brightness(1.05);
+}
+
+/* Loading Spinner */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+  border-width: 0.3rem;
+}
+
+/* Text Styles */
+.display-4 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* Card Shadows */
+.shadow-sm {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+}
+
+.shadow-lg {
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 1199px) {
+  .stat-card h3 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .display-4 {
+    font-size: 2.5rem;
+  }
+  
+  .stat-card h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .dashboard {
+    padding: 1rem;
+  }
+  
+  /* Keep stats horizontal on mobile with scroll */
+  .stats-container .row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  
+  .stats-container .col-6 {
+    flex: 0 0 45%;
+    min-width: 150px;
+  }
+  
+  .display-4 {
+    font-size: 1.75rem;
+  }
+  
+  .stat-icon {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+  
+  .stat-card h3 {
+    font-size: 1.25rem;
+  }
+  
+  .chart-card .card-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .display-4 {
+    font-size: 1.5rem;
+  }
+  
+  .stats-container .col-6 {
+    flex: 0 0 42%;
+    min-width: 140px;
+  }
+}
+
+/* Custom Scrollbar */
+.dashboard::-webkit-scrollbar,
+.stats-container .row::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.dashboard::-webkit-scrollbar-track,
+.stats-container .row::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.dashboard::-webkit-scrollbar-thumb,
+.stats-container .row::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+.dashboard::-webkit-scrollbar-thumb:hover,
+.stats-container .row::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+/* Background Light Effect */
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+/* Rounded Elements */
+.rounded {
+  border-radius: 0.5rem !important;
+}
+
+/* Gap Utilities */
+.g-3 {
+  gap: 1rem;
+}
+
+.g-4 {
+  gap: 1.5rem;
+}
+
+/* Height Utilities */
+.h-100 {
+  height: 100% !important;
+}
+
+/* Margin and Padding */
+.mb-2 {
+  margin-bottom: 0.5rem !important;
+}
+
+.mb-3 {
+  margin-bottom: 1rem !important;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem !important;
+}
+
+.mb-5 {
+  margin-bottom: 3rem !important;
+}
+
+.mt-3 {
+  margin-top: 1rem !important;
+}
+
+.p-3 {
+  padding: 1rem !important;
+}
+
+/* Display Utilities */
+.d-flex {
+  display: flex !important;
+}
+
+.d-block {
+  display: block !important;
+}
+
+/* Flexbox Utilities */
+.justify-content-between {
+  justify-content: space-between !important;
+}
+
+.align-items-center {
+  align-items: center !important;
+}
+
+/* Text Utilities */
+.text-center {
+  text-align: center !important;
+}
+
+.text-uppercase {
+  text-transform: uppercase !important;
+}
+
+.small {
+  font-size: 0.875rem;
+}
+
+.fw-bold {
+  font-weight: 700 !important;
+}
+
+/* Border Utilities */
+.border-0 {
+  border: 0 !important;
+}
+
+/* Animation Delays */
+[style*="animation-delay: 0.1s"] {
+  animation-delay: 0.1s;
+}
+
+[style*="animation-delay: 0.2s"] {
+  animation-delay: 0.2s;
+}
+
+[style*="animation-delay: 0.3s"] {
+  animation-delay: 0.3s;
+}
+
+[style*="animation-delay: 0.4s"] {
+  animation-delay: 0.4s;
+}
+
+/* Print Styles */
+@media print {
+  .dashboard {
+    background: white;
+    padding: 0;
+  }
+  
+  .stat-card:hover {
+    transform: none;
+    box-shadow: none !important;
+  }
+  
+  .badge,
+  .pulse {
+    animation: none;
+  }
+}
+
+
+.dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.chart-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+.icon-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.activity-list {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.activity-item {
+  transition: background-color 0.2s ease;
+}
+
+.activity-item:hover {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.activity-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Custom scrollbar for activity list */
+.activity-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.activity-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.activity-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.activity-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboard .d-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .icon-wrapper {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
+
+/* Card title styling */
+.card-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Progress bar enhancements */
+.progress {
+  height: 6px;
+  border-radius: 3px;
+}
+
+/* Badge enhancements */
+.badge {
+  font-size: 0.7rem;
+  padding: 0.3em 0.6em;
+}
+
+
+/* Fix for Recharts tooltip z-index issue */
+.recharts-tooltip-wrapper {
+  z-index: 9999 !important;
+}
+
+.recharts-default-tooltip {
+  z-index: 10000 !important;
+  position: relative;
+}
+
+.recharts-tooltip-wrapper {
+  pointer-events: none;
+}
